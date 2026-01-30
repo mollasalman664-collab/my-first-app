@@ -1,0 +1,8 @@
+
+{
+  "name": "Gemini AI Photo Studio",
+  "description": "A powerful image editing tool powered by Gemini 2.5 Flash Image. Upload photos, apply AI transformations like formal dress changes or background removal, and export with specific dimensions and file size targets.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
